@@ -73,7 +73,7 @@ html[data-theme="dark"] .footer-col b{color:#f2f3f5}
 </style>
 </head>
 <body>
-<div class="announcement">A LITTLE SOMETHING EXTRA — <b>FREE SHIPPING</b> ON YOUR FIRST ORDER</div>
+<div class="announcement">A LITTLE SOMETHING EXTRA — <b>FREE SHIPPING</b> ON YOUR FIRST TWO ORDER</div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
