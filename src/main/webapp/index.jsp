@@ -70,6 +70,99 @@ html[data-theme="dark"] .sort option{background:#1b222b;color:#f2f3f5}
 html[data-theme="dark"] .newsletter input{border-color:#414a56;background:#202731}
 html[data-theme="dark"] .footer-col b{color:#f2f3f5}
 
+
+/* Monochrome black-and-white visual theme */
+:root{
+  --ink:#171717;
+  --muted:#666666;
+  --paper:#ffffff;
+  --line:#e5e5e5;
+  --brand:#171717;
+  --brand2:#000000;
+  --shadow:0 14px 44px #00000010;
+}
+body{background:#fff;color:#171717}
+.announcement{background:#111;color:#fff}
+.announcement b,.eyebrow,.kicker{color:#fff}
+.brand i{background:#111;color:#fff}
+.hero-panel:before{filter:grayscale(1);background-image:linear-gradient(90deg,#080808ed 0%,#080808b8 45%,#08080810 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88")}
+.hero h1 span{color:#d9d9d9}
+.primary{background:#111;color:#fff}
+.primary:hover{background:#333;color:#fff}
+.category i{background:#f1f1f1;color:#111}
+.category:hover{border-color:#999}
+.filter.active,.filter:hover{background:#111;border-color:#111;color:#fff}
+.tag.sale{background:#111;color:#fff}
+.wish.on{color:#111}
+.add:hover{background:#111;color:#fff;border-color:#111}
+.editorial-card img{filter:grayscale(1)}
+.deal{background:#ededed}
+.deal-copy .kicker{color:#333}
+.deal-price{color:#111}
+.newsletter{background:#111}
+.newsletter .kicker{color:#d5d5d5}
+.footer-col a:hover,.link{color:#111}
+.toast{background:#111;color:#fff}
+
+/* Dark mode uses deep black surfaces, white type and grey borders */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#f5f5f5;
+  --muted:#a5a5a5;
+  --paper:#080808;
+  --line:#303030;
+  --brand:#f5f5f5;
+  --brand2:#d8d8d8;
+  --shadow:0 16px 48px #0009;
+}
+html[data-theme="dark"] body{background:#080808;color:#f5f5f5}
+html[data-theme="dark"] header{background:#080808ed;border-bottom-color:#292929}
+html[data-theme="dark"] .announcement{background:#000;color:#eee}
+html[data-theme="dark"] .brand i{background:#f5f5f5;color:#080808}
+html[data-theme="dark"] .search,
+html[data-theme="dark"] .icon-btn,
+html[data-theme="dark"] .category,
+html[data-theme="dark"] .product,
+html[data-theme="dark"] .review,
+html[data-theme="dark"] .filter,
+html[data-theme="dark"] .sort{background:#171717;color:#f5f5f5;border-color:#333}
+html[data-theme="dark"] .search input{color:#f5f5f5}
+html[data-theme="dark"] .benefit i,
+html[data-theme="dark"] .category i{background:#292929;color:#f5f5f5}
+html[data-theme="dark"] .filter.active,
+html[data-theme="dark"] .filter:hover{background:#f5f5f5;border-color:#f5f5f5;color:#080808}
+html[data-theme="dark"] .hero-panel:before{background-image:linear-gradient(90deg,#000000ed 0%,#000000b8 45%,#00000010 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88")}
+html[data-theme="dark"] .hero h1 span{color:#cfcfcf}
+html[data-theme="dark"] .primary{background:#f5f5f5;color:#080808}
+html[data-theme="dark"] .primary:hover{background:#d8d8d8;color:#080808}
+html[data-theme="dark"] .category:hover{border-color:#777}
+html[data-theme="dark"] .tag{background:#292929;color:#f5f5f5}
+html[data-theme="dark"] .tag.sale{background:#f5f5f5;color:#080808}
+html[data-theme="dark"] .wish{background:#242424;color:#eee}
+html[data-theme="dark"] .wish.on{color:#fff}
+html[data-theme="dark"] .add{background:#242424;border-color:#414141;color:#f5f5f5}
+html[data-theme="dark"] .add:hover{background:#f5f5f5;border-color:#f5f5f5;color:#080808}
+html[data-theme="dark"] .deal{background:#1b1b1b}
+html[data-theme="dark"] .deal-copy .kicker{color:#d0d0d0}
+html[data-theme="dark"] .deal-copy p{color:#bcbcbc}
+html[data-theme="dark"] .deal-price{color:#f5f5f5}
+html[data-theme="dark"] .time{background:#303030;color:#fff}
+html[data-theme="dark"] .newsletter{background:#000}
+html[data-theme="dark"] .newsletter input{background:#171717;border-color:#444;color:#fff}
+html[data-theme="dark"] .footer-col b,
+html[data-theme="dark"] .benefit strong,
+html[data-theme="dark"] .category strong,
+html[data-theme="dark"] .name,
+html[data-theme="dark"] .section h2{color:#f5f5f5}
+html[data-theme="dark"] .footer-col a:hover,
+html[data-theme="dark"] .link{color:#fff}
+html[data-theme="dark"] .toast{background:#f5f5f5;color:#080808}
+html[data-theme="dark"] .mobile-nav{background:#111;border-color:#333}
+html[data-theme="dark"] .mobile-nav a{color:#f5f5f5}
+html[data-theme="dark"] .empty{background:#171717;border-color:#333;color:#bbb}
+html[data-theme="dark"] .sort option{background:#171717;color:#fff}
+html[data-theme="dark"] .icon-btn:hover{background:#f5f5f5;color:#080808}
+
 </style>
 </head>
 <body>
